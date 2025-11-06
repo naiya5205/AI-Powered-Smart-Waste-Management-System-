@@ -1,0 +1,88 @@
+{
+  "bins": [
+    {
+      "id": "BIN-001",
+      "location": "Main Street - North",
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "capacity": 200,
+      "sensors": [],
+      "fillLevel": 45,
+      "temperature": 22,
+      "weight": 90,
+      "lastCollection": "2025-01-04T10:00:00Z",
+      "nextCollection": "2025-01-08T10:00:00Z",
+      "status": "normal"
+    },
+    {
+      "id": "BIN-002",
+      "location": "Main Street - South",
+      "latitude": 40.7108,
+      "longitude": -74.008,
+      "capacity": 200,
+      "sensors": [],
+      "fillLevel": 78,
+      "temperature": 24,
+      "weight": 156,
+      "lastCollection": "2025-01-03T10:00:00Z",
+      "nextCollection": "2025-01-07T10:00:00Z",
+      "status": "warning"
+    },
+    {
+      "id": "BIN-003",
+      "location": "Park Avenue - East",
+      "latitude": 40.7148,
+      "longitude": -73.996,
+      "capacity": 200,
+      "sensors": [],
+      "fillLevel": 92,
+      "temperature": 26,
+      "weight": 184,
+      "lastCollection": "2025-01-02T10:00:00Z",
+      "nextCollection": "2025-01-06T10:00:00Z",
+      "status": "critical"
+    },
+    {
+      "id": "BIN-004",
+      "location": "Park Avenue - West",
+      "latitude": 40.7138,
+      "longitude": -74.016,
+      "capacity": 200,
+      "sensors": [],
+      "fillLevel": 34,
+      "temperature": 20,
+      "weight": 68,
+      "lastCollection": "2025-01-05T10:00:00Z",
+      "nextCollection": "2025-01-09T10:00:00Z",
+      "status": "normal"
+    },
+    {
+      "id": "BIN-005",
+      "location": "Central Square",
+      "latitude": 40.7158,
+      "longitude": -74.006,
+      "capacity": 200,
+      "sensors": [],
+      "fillLevel": 85,
+      "temperature": 25,
+      "weight": 170,
+      "lastCollection": "2025-01-03T14:00:00Z",
+      "nextCollection": "2025-01-07T14:00:00Z",
+      "status": "warning"
+    },
+    {
+      "id": "BIN-006",
+      "location": "Downtown District",
+      "latitude": 40.7168,
+      "longitude": -73.986,
+      "capacity": 200,
+      "sensors": [],
+      "fillLevel": 56,
+      "temperature": 23,
+      "weight": 112,
+      "lastCollection": "2025-01-04T14:00:00Z",
+      "nextCollection": "2025-01-08T14:00:00Z",
+      "status": "normal"
+    }
+  ]
+}
